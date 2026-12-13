@@ -7,3 +7,4 @@ target
 *.p12
 *.pem
 *.sso
+/Wallet_fullstackIII/
